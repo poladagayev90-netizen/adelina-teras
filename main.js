@@ -720,15 +720,9 @@
   function initMotion() {
     if (prefersReduced) return;
 
-    // Smooth scroll with Lenis synced to GSAP ticker (matches ProHC, no CSS smooth conflict)
+    // Native browser scroll (zero scroll-jacking lag on 83-dish menu); GSAP ScrollTrigger runs natively
     if (window.gsap && window.ScrollTrigger) {
       window.gsap.registerPlugin(window.ScrollTrigger);
-    }
-    if (window.Lenis && window.gsap) {
-      const lenis = new window.Lenis({ lerp: 0.12, smoothWheel: true });
-      if (window.ScrollTrigger) lenis.on('scroll', window.ScrollTrigger.update);
-      window.gsap.ticker.add((t) => lenis.raf(t * 1000));
-      window.gsap.ticker.lagSmoothing(0);
     }
 
     if (window.gsap && window.ScrollTrigger) {
