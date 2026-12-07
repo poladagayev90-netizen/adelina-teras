@@ -52,7 +52,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   overflow-x: clip;
   background: var(--emerald-950);
 }
@@ -201,14 +201,15 @@ h1, h2, h3, .hero__title-line, .sec-title {
 }
 
 .btn--gold {
-  background: linear-gradient(135deg, var(--gold-300) 0%, var(--gold-500) 100%);
+  background: var(--gold-400, #D9B15F);
   color: var(--emerald-950);
-  box-shadow: 0 10px 26px rgba(200, 157, 66, 0.28);
+  box-shadow: 0 2px 6px rgba(7, 25, 17, 0.22);
 }
 
 .btn--gold:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(200, 157, 66, 0.42);
+  background: var(--gold-300);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(7, 25, 17, 0.28);
 }
 
 .btn--emerald {
@@ -673,10 +674,9 @@ h1, h2, h3, .hero__title-line, .sec-title {
    ========================================================= */
 .eyebrow {
   display: inline-block;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   color: var(--gold-600);
   margin-bottom: 10px;
 }
@@ -955,13 +955,11 @@ h1, h2, h3, .hero__title-line, .sec-title {
   width: 84%;
   height: 84%;
   object-fit: contain;
-  filter: var(--shadow-plate);
-  transition: transform 0.45s var(--ease-out), filter 0.35s ease;
+  transition: transform 0.35s var(--ease-out);
 }
 
 .dish-card:hover .dish-card__img {
-  transform: translateY(-7px) scale(1.08) rotate(-2deg);
-  filter: var(--shadow-plate-lift);
+  transform: translateY(-6px) scale(1.06) rotate(-1.5deg);
 }
 
 .dish-card__zoom-pill {
@@ -972,21 +970,34 @@ h1, h2, h3, .hero__title-line, .sec-title {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 5px 10px;
-  border-radius: var(--radius-pill);
-  background: var(--emerald-900);
-  color: var(--gold-300);
+  padding: 4px 9px;
+  border-radius: 8px;
+  background: rgba(11, 39, 31, 0.88);
+  color: var(--cream-100);
   font-size: 11px;
   font-weight: 600;
-  box-shadow: 0 6px 14px rgba(11, 39, 31, 0.25);
-  transition: transform 0.25s ease, background 0.25s ease;
+  opacity: 0.88;
+  transition: transform 0.2s ease, background 0.2s ease, opacity 0.2s ease;
 }
 
-.dish-card:hover .dish-card__zoom-pill {
-  background: var(--gold-500);
-  color: var(--emerald-950);
-  transform: scale(1.05);
+.dish-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 320px;
 }
+
+@media (hover: hover) and (pointer: fine) {
+  .dish-card__zoom-pill { opacity: 0; transform: translateY(4px); }
+  .dish-card:hover .dish-card__zoom-pill,
+  .dish-card:focus-within .dish-card__zoom-pill {
+    opacity: 1;
+    transform: translateY(0);
+    background: var(--emerald-900);
+    color: var(--gold-300);
+  }
+}
+
+::selection { background: rgba(217, 177, 95, 0.35); color: var(--emerald-950); }
+.dish-card__price, .hero-stat__val, .rating-pill__score { font-variant-numeric: tabular-nums; }
 
 .dish-card__popular {
   position: absolute;

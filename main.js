@@ -178,7 +178,7 @@
               <span class="dish-card__ring" aria-hidden="true"></span>
               ${dish.popular ? `<span class="dish-card__popular">★ TOP</span>` : ''}
               <img src="${dish.img}" alt="${dish.name[state.lang]}" class="dish-card__img" loading="lazy" width="240" height="240">
-              <span class="dish-card__zoom-pill">🔍 ${t('dish_zoom')}</span>
+              <span class="dish-card__zoom-pill"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> ${t('dish_zoom')}</span>
             </button>
             <div class="dish-card__body">
               <button type="button" class="dish-card__title" data-open-dish="${dish.id}">${dish.name[state.lang]}</button>
@@ -720,21 +720,18 @@
   function initMotion() {
     if (prefersReduced) return;
 
-    // Smooth scroll with Lenis
-    if (window.Lenis) {
-      const lenis = new window.Lenis({
-        duration: 1.05,
-        smoothWheel: true
-      });
-      function raf(time) {
-        lenis.raf(time);
-        requestAnimationFrame(raf);
-      }
-      requestAnimationFrame(raf);
+    // Smooth scroll with Lenis synced to GSAP ticker (matches ProHC, no CSS smooth conflict)
+    if (window.gsap && window.ScrollTrigger) {
+      window.gsap.registerPlugin(window.ScrollTrigger);
+    }
+    if (window.Lenis && window.gsap) {
+      const lenis = new window.Lenis({ lerp: 0.12, smoothWheel: true });
+      if (window.ScrollTrigger) lenis.on('scroll', window.ScrollTrigger.update);
+      window.gsap.ticker.add((t) => lenis.raf(t * 1000));
+      window.gsap.ticker.lagSmoothing(0);
     }
 
     if (window.gsap && window.ScrollTrigger) {
-      window.gsap.registerPlugin(window.ScrollTrigger);
 
       // Gentle transform-only entrance for cards on scroll (never opacity:0 trap!)
       window.gsap.utils.toArray('.review-card, .board-card').forEach((card) => {
