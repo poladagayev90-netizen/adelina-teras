@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Adelina Teras — Ailəvi Restoran & Canlı Menyu | Bakı, Məhəmmədi</title>
+  <meta name="description" content="Adelina Lounge | Terrace — Məhəmmədi qəsəbəsində ailəvi restoran, teras, manqal kababları, soba pidesi, pizzalar və canlı interaktiv menyu. 5.0 ★ Google Maps.">
+  <meta name="theme-color" content="#0B271F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B271F'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23E5C77B'%3EA%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Cormorant Garamond (AZ Latin-Ext + Cyrillic) & Plus Jakarta Sans + Manrope (RU fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Adelina Lounge | Terrace",
+    "alternateName": "Adelina Teras",
+    "servesCuisine": ["Azerbaijani", "Turkish", "Grill", "Pizza", "Family Dining"],
+    "priceRange": "10–20 AZN",
+    "telephone": "+994103191211",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Heydər Əliyev pr. 660, Ekonom marketin yanı, Məhəmmədi qəsəbəsi",
+      "addressLocality": "Bakı",
+      "addressCountry": "AZ"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.5070599,
+      "longitude": 49.9103319
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "09:30",
+        "closes": "23:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "10"
+    },
+    "sameAs": [
+      "https://www.instagram.com/adelina_terrace_baku/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Brand Intro Preloader (2s max, removed cleanly after finish & skipped on reduced-motion) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__ring" viewBox="0 0 220 220" width="220" height="220" fill="none">
+        <circle cx="110" cy="110" r="102" stroke="rgba(212,175,90,0.22)" stroke-width="1"/>
+        <circle class="preloader__arc" cx="110" cy="110" r="94" stroke="url(#goldGrad)" stroke-width="1.6" stroke-dasharray="590" stroke-dashoffset="590"/>
+        <circle cx="110" cy="110" r="82" stroke="rgba(212,175,90,0.18)" stroke-width="0.8" stroke-dasharray="4 6"/>
+        <defs>
+          <linearGradient id="goldGrad" x1="0" y1="0" x2="220" y2="220">
+            <stop offset="0%" stop-color="#F2D785"/>
+            <stop offset="50%" stop-color="#C8A24A"/>
+            <stop offset="100%" stop-color="#F2D785"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <img src="assets/adelina-logo.webp" alt="Adelina Teras" class="preloader__logo" width="168" height="68">
+      <p class="preloader__tag">AİLƏVİ RESTORAN · TERAS</p>
+    </div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="nav" id="siteNav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Adelina Teras ana səhifə">
+        <img src="assets/adelina-logo.webp" alt="Adelina Teras" class="nav__logo" width="118" height="48">
+      </a>
+
+      <nav class="nav__links" aria-label="Əsas naviqasiya">
+        <a href="#menu" data-i18n="nav_menu">Canlı Menyu</a>
+        <a href="#sets" data-i18n="nav_sets">Setlər &amp; Tədbirlər</a>
+        <a href="#reviews" data-i18n="nav_reviews">Rəylər</a>
+        <a href="#reserve" data-i18n="nav_reserve">Rezervasiya</a>
+        <a href="#visit" data-i18n="nav_visit">Ünvan</a>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" aria-label="Dil seçimi">
+          <button type="button" class="lang-btn is-active" data-lang="az">AZ</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="cart-pill" id="navCartBtn" aria-label="Sifariş siyahısı">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 6h16l-1.5 11.5a2 2 0 0 1-2 1.5H7.5a2 2 0 0 1-2-1.5L4 6Z"/>
+            <path d="M9 6V5a3 3 0 0 1 6 0v1"/>
+          </svg>
+          <span data-i18n="cart_btn">Sifariş</span>
+          <span class="cart-pill__count" id="navCartCount">0</span>
+        </button>
+
+        <a href="#reserve" class="btn btn--gold btn--sm nav__cta" data-i18n="nav_cta">Masa ayır</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero__bg-pattern" aria-hidden="true">
+        <svg class="hero__mandala" viewBox="0 0 600 600" fill="none">
+          <g stroke="rgba(229,199,123,0.13)" stroke-width="0.9">
+            <circle cx="300" cy="300" r="280"/>
+            <circle cx="300" cy="300" r="240" stroke-dasharray="4 8"/>
+            <circle cx="300" cy="300" r="196"/>
+            <circle cx="300" cy="300" r="145" stroke-dasharray="2 6"/>
+            <path d="M300 20 L330 140 L440 70 L390 190 L530 175 L430 265 L580 300 L430 335 L530 425 L390 410 L440 530 L330 460 L300 580 L270 460 L160 530 L210 410 L70 425 L170 335 L20 300 L170 265 L70 175 L210 190 L160 70 L270 140 Z"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="hero__badges">
+            <span class="status-pill" id="heroStatus">
+              <span class="status-pill__dot" aria-hidden="true"></span>
+              <span id="heroStatusText">Yoxlanır...</span>
+            </span>
+            <a href="#reviews" class="rating-pill">
+              <span class="rating-pill__star" aria-hidden="true">★</span>
+              <strong>5.0</strong>
+              <span data-i18n="hero_rating_meta">Google Maps · 10 rəy</span>
+            </a>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="hero__title-line" data-i18n="hero_h1_1">Ailəvi süfrənin</span>
+            <span class="hero__title-line hero__title-accent" data-i18n="hero_h1_2">canlı ləzzət xəritəsi</span>
+          </h1>
+
+          <p class="hero__lead" data-i18n="hero_lead">
+            20 səhifəlik PDF menyunu vərəqləməyə son. Adelina Teras-ın bütün 83 təamını real boşqablarda görün, istənilən yeməyə toxunub yaxın planda yoxlayın və bir kliklə WhatsApp-dan masa və ya sifariş ayırın.
+          </p>
+
+          <div class="hero__cta-row">
+            <a href="#menu" class="btn btn--gold btn--lg magnetic" data-i18n="hero_cta_menu">
+              Canlı Menyuya Bax
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#reserve" class="btn btn--ghost-light btn--lg" data-i18n="hero_cta_reserve">Masa Rezerv Et</a>
+          </div>
+
+          <div class="hero__facts">
+            <div class="hero__fact">
+              <span class="hero__fact-num">83</span>
+              <span class="hero__fact-label" data-i18n="fact_dishes">Real menyu təamı</span>
+            </div>
+            <div class="hero__fact">
+              <span class="hero__fact-num">09:30–23:00</span>
+              <span class="hero__fact-label" data-i18n="fact_hours">Hər gün açıq</span>
+            </div>
+            <div class="hero__fact">
+              <span class="hero__fact-num">10–20 ₼</span>
+              <span class="hero__fact-label" data-i18n="fact_price">Orta hesab · 1 nəfər</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right side: Interactive Floating Platter Preview -->
+        <div class="hero__stage" aria-label="Seçilmiş təamlar">
+          <div class="hero-orbit">
+            <div class="hero-orbit__halo" aria-hidden="true"></div>
+            <button type="button" class="hero-plate hero-plate--main" data-open-dish="tike-kabab" aria-label="Tikə kabab — yaxından bax">
+              <img src="assets/dishes/tike-kabab.webp" alt="Tikə kabab" width="320" height="320">
+              <span class="hero-plate__tag">
+                <strong>Tikə kabab</strong>
+                <em>7.00 ₼ · 🔍</em>
+              </span>
+            </button>
+
+            <button type="button" class="hero-plate hero-plate--top" data-open-dish="sezar-salati" aria-label="Sezar salatı toyuq ilə — yaxından bax">
+              <img src="assets/dishes/sezar-salati.webp" alt="Sezar salatı toyuq ilə" width="190" height="190">
+              <span class="hero-plate__mini">Sezar · 9.00 ₼</span>
+            </button>
+
+            <button type="button" class="hero-plate hero-plate--bottom" data-open-dish="meksikano" aria-label="Meksikano pizza — yaxından bax">
+              <img src="assets/dishes/meksikano.webp" alt="Meksikano pizza" width="200" height="200">
+              <span class="hero-plate__mini">Meksikano · 18.00 ₼</span>
+            </button>
+          </div>
+          <div class="hero-orbit__hint">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_plate_hint">İstənilən boşqaba toxun — yaxın planda bax</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scrolling ticker -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>MANQAL KABABLARI</span><i>✦</i>
+          <span>SOBA PİDESİ &amp; LAHMACUN</span><i>✦</i>
+          <span>SƏHƏR YEMƏYİ SETİ · 24 ₼</span><i>✦</i>
+          <span>BALIQ SETİ · 39 ₼</span><i>✦</i>
+          <span>CANLI MUSİQİ &amp; TERAS</span><i>✦</i>
+          <span>ŞƏKİ PİTİSİ</span><i>✦</i>
+          <span>YANARDAĞDAN 3 DƏQİQƏ</span><i>✦</i>
+          <span>MANQAL KABABLARI</span><i>✦</i>
+          <span>SOBA PİDESİ &amp; LAHMACUN</span><i>✦</i>
+          <span>SƏHƏR YEMƏYİ SETİ · 24 ₼</span><i>✦</i>
+          <span>BALIQ SETİ · 39 ₼</span><i>✦</i>
+          <span>CANLI MUSİQİ &amp; TERAS</span><i>✦</i>
+          <span>ŞƏKİ PİTİSİ</span><i>✦</i>
+          <span>YANARDAĞDAN 3 DƏQİQƏ</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE LIVING MENU SECTION -->
+    <section class="menu-sec" id="menu">
+      <div class="container">
+        <div class="sec-head menu-sec__head">
+          <div>
+            <span class="eyebrow" data-i18n="menu_eyebrow">PDF-DƏN CANLI TƏCRÜBƏYƏ</span>
+            <h2 class="sec-title" data-i18n="menu_title">Boşqaba toxunun, yaxından baxın</h2>
+          </div>
+          <p class="sec-sub" data-i18n="menu_sub">
+            Bütün qiymətlər və təamlar Adelina Teras-ın rəsmi menyusundan götürülüb. İstənilən yeməyin üzərinə vurun — boşqab animasiya ilə ön plana gəlsin, tərkibinə və 1.75× yaxın planına baxın.
+          </p>
+        </div>
+
+        <!-- Search + Quick Filter Bar -->
+        <div class="menu-controls">
+          <div class="search-box">
+            <svg class="search-box__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+            </svg>
+            <input type="search" id="menuSearch" autocomplete="off" placeholder="Yemək və ya tərkib axtar (məs. kabab, sezar, mozarella)..." aria-label="Menyuda axtar">
+            <button type="button" class="search-box__clear" id="searchClear" hidden aria-label="Axtarışı təmizlə">✕</button>
+          </div>
+
+          <div class="menu-meta-pill">
+            <span id="menuResultCount">83 təam</span>
+            <span class="menu-meta-pill__sep">·</span>
+            <span data-i18n="menu_pdf_note">Rəsmi PDF qiymətləri</span>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="cat-tabs-wrap">
+          <div class="cat-tabs" id="catTabs" role="tablist" aria-label="Menyu kateqoriyaları"></div>
+        </div>
+
+        <!-- Visual Dish Grid (Pages 2-16 Real Cutout Plates) -->
+        <div class="dish-grid" id="dishGrid" aria-live="polite"></div>
+
+        <!-- Empty state -->
+        <div class="menu-empty" id="menuEmpty" hidden>
+          <p data-i18n="menu_empty">Bu axtarışa uyğun yemək tapılmadı.</p>
+          <button type="button" class="btn btn--outline" id="resetMenuBtn" data-i18n="menu_reset">Bütün menyunu göstər</button>
+        </div>
+
+        <!-- Desserts, Cold Drinks & Hot Drinks Illustrated Boards (Pages 17-19) -->
+        <div class="boards-grid" id="drinkBoards"></div>
+      </div>
+    </section>
+
+    <!-- SETS, BANKETS & SIGNATURE OFFERS (Horizontal Showcase on Desktop / Carousel on Mobile) -->
+    <section class="sets-sec" id="sets">
+      <div class="container">
+        <div class="sec-head sets-sec__head">
+          <div>
+            <span class="eyebrow eyebrow--gold" data-i18n="sets_eyebrow">SÜFRƏ SETLƏRİ &amp; TƏDBİRLƏR</span>
+            <h2 class="sec-title sec-title--light" data-i18n="sets_title">Ailə və dostlar üçün hazır süfrələr</h2>
+          </div>
+          <p class="sec-sub sec-sub--light" data-i18n="sets_sub">
+            Adelina Teras-ın Instagram səhifəsində paylaşdığı real setlər, canlı musiqi gecələri və ad günü, nişan, xına banketləri.
+          </p>
+        </div>
+      </div>
+
+      <div class="sets-viewport" id="setsViewport">
+        <div class="sets-track" id="setsTrack"></div>
+      </div>
+    </section>
+
+    <!-- VERIFIED GOOGLE MAPS REVIEWS -->
+    <section class="reviews-sec" id="reviews">
+      <div class="container">
+        <div class="sec-head reviews-sec__head">
+          <div>
+            <span class="eyebrow" data-i18n="rev_eyebrow">QONAQLARIN SƏSİ · GOOGLE MAPS</span>
+            <h2 class="sec-title" data-i18n="rev_title">5.0 ulduzlu ailəvi qonaqpərvərlik</h2>
+          </div>
+          <div class="reviews-score-card">
+            <div class="reviews-score-card__num">5.0</div>
+            <div>
+              <div class="reviews-score-card__stars" aria-label="5 ulduz">★★★★★</div>
+              <div class="reviews-score-card__meta" data-i18n="rev_meta">10 rəy · Google Maps (yoxlanılıb)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TABLE RESERVATION & ORDER BUILDER → WHATSAPP -->
+    <section class="reserve-sec" id="reserve">
+      <div class="container reserve-grid">
+        <div class="reserve-copy">
+          <span class="eyebrow eyebrow--gold" data-i18n="res_eyebrow">ONLAYN REZERVASİYA</span>
+          <h2 class="sec-title sec-title--light" data-i18n="res_title">Masanızı 30 saniyəyə ayırın</h2>
+          <p class="sec-sub sec-sub--light" data-i18n="res_sub">
+            Zal, açıq teras və ya banket masasını seçin — hazır mesaj birbaşa Adelina Teras-ın WhatsApp nömrəsinə açılır. İstəsəniz menyudan seçdiyiniz yeməklər də mesajın içinə avtomatik əlavə olunur.
+          </p>
+
+          <ul class="reserve-perks">
+            <li>
+              <span class="perk-icon" aria-hidden="true">✦</span>
+              <span data-i18n="perk_1">Ad gününə özəl 15% endirim (Instagram kampaniyası)</span>
+            </li>
+            <li>
+              <span class="perk-icon" aria-hidden="true">✦</span>
+              <span data-i18n="perk_2">Canlı musiqi gecələri, ailəvi və banket masaları</span>
+            </li>
+            <li>
+              <span class="perk-icon" aria-hidden="true">✦</span>
+              <span data-i18n="perk_3">Yanardağ qoruğundan cəmi 3 dəqiqəlik məsafə</span>
+            </li>
+          </ul>
+
+          <div class="reserve-cart-preview" id="reserveCartPreview" hidden>
+            <div class="reserve-cart-preview__head">
+              <strong data-i18n="res_cart_title">Seçilmiş yeməklər mesajınıza daxil ediləcək</strong>
+              <button type="button" class="link-btn" id="openCartFromReserve" data-i18n="res_cart_edit">Düzəlt</button>
+            </div>
+            <div id="reserveCartSummary" class="reserve-cart-preview__list"></div>
+          </div>
+        </div>
+
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="resZone" data-i18n="f_zone">Məkan seçimi</label>
+              <div class="zone-pills" role="radiogroup" aria-label="Məkan seçimi">
+                <button type="button" class="zone-pill is-active" data-zone="Teras" data-i18n="zone_terrace">Teras</button>
+                <button type="button" class="zone-pill" data-zone="Ailəvi Zal" data-i18n="zone_hall">Ailəvi Zal</button>
+                <button type="button" class="zone-pill" data-zone="Banket" data-i18n="zone_banquet">Banket</button>
+              </div>
+              <input type="hidden" id="resZone" value="Teras">
+            </div>
+          </div>
+
+          <div class="form-row form-row--2">
+            <div class="field">
+              <label for="resDate" data-i18n="f_date">Tarix</label>
+              <input type="date" id="resDate" required>
+            </div>
+            <div class="field">
+              <label for="resTime" data-i18n="f_time">Saat</label>
+              <select id="resTime">
+                <option value="10:00">10:00</option>
+                <option value="12:00">12:00</option>
+                <option value="14:00">14:00</option>
+                <option value="16:00">16:00</option>
+                <option value="18:00">18:00</option>
+                <option value="19:30" selected>19:30</option>
+                <option value="20:30">20:30</option>
+                <option value="21:30">21:30</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row form-row--2">
+            <div class="field">
+              <label for="resGuests" data-i18n="f_guests">Qonaq sayı</label>
+              <div class="stepper">
+                <button type="button" class="stepper__btn" id="guestsMinus" aria-label="Qonaq sayını azalt">−</button>
+                <input type="number" id="resGuests" value="4" min="1" max="60" readonly>
+                <button type="button" class="stepper__btn" id="guestsPlus" aria-label="Qonaq sayını artır">+</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="resName" data-i18n="f_name">Adınız</label>
+              <input type="text" id="resName" placeholder="Məs. Rəşad" autocomplete="name">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="resNote" data-i18n="f_note">Əlavə qeyd (istəyə bağlı)</label>
+              <input type="text" id="resNote" placeholder="Məs. Ad günü süfrəsi, səhər yeməyi seti, piti...">
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--gold btn--lg btn--full magnetic" id="reserveSubmitBtn">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.03.96.3.15.5.22.57.35.07.12.07.72-.17 1.4Z"/></svg>
+            <span data-i18n="res_submit">WhatsApp ilə Rezerv Göndər</span>
+          </button>
+
+          <p class="reserve-disclaimer" data-i18n="res_disclaimer">
+            Rezervasiya yalnız administratorun WhatsApp təsdiq mesajından sonra qüvvəyə minir.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- VISIT & HOURS SECTION -->
+    <section class="visit-sec" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-card">
+          <span class="eyebrow" data-i18n="visit_eyebrow">ÜNVAN &amp; ƏLAQƏ</span>
+          <h2 class="sec-title" data-i18n="visit_title">Sizi Adelina Teras-da gözləyirik</h2>
+          <p class="visit-address">Məhəmmədi qəsəbəsi, Heydər Əliyev pr. 660, Ekonom marketin yanı, Bakı</p>
+          <p class="visit-landmark" data-i18n="visit_landmark">Yanardağ qoruğundan 3 dəqiqə · Ailəvi istirahət və geniş teras</p>
+
+          <div class="visit-contacts">
+            <a href="tel:+994103191211" class="contact-chip">
+              <span class="contact-chip__label" data-i18n="phone_main">Əsas nömrə &amp; WhatsApp</span>
+              <strong>+994 10 319 12 11</strong>
+            </a>
+            <a href="tel:+994503911211" class="contact-chip">
+              <span class="contact-chip__label" data-i18n="phone_alt">Rezervasiya xətti</span>
+              <strong>+994 50 391 12 11</strong>
+            </a>
+          </div>
+
+          <div class="visit-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Adelina+Terrace+Mehemmedi+Heyder+Eliyev+660+Baku" target="_blank" rel="noopener" class="btn btn--emerald">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span data-i18n="visit_route">Google Xəritədə yol tarifi</span>
+            </a>
+            <a href="https://www.instagram.com/adelina_terrace_baku/" target="_blank" rel="noopener" class="btn btn--outline">
+              @adelina_terrace_baku
+            </a>
+          </div>
+        </div>
+
+        <div class="hours-card">
+          <div class="hours-card__top">
+            <h3 data-i18n="hours_title">İş saatları</h3>
+            <span class="hours-card__badge" id="hoursLiveBadge">Bakı vaxtı</span>
+          </div>
+          <ul class="hours-list" id="hoursList"></ul>
+          <p class="hours-card__note" data-i18n="hours_note">
+            Instagram profilinə əsasən 09:30–23:00 (Google Maps-də 10:00–22:00 qeyd olunub; gec saatlarda gəlməzdən əvvəl zəng etməyi tövsiyə edirik).
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/adelina-logo.webp" alt="Adelina Teras" width="132" height="54">
+        <p data-i18n="footer_tagline">Ailəvi restoran &amp; teras · Məhəmmədi, Bakı</p>
+      </div>
+      <div class="footer__meta">
+        <span data-i18n="footer_demo">Konsept dizayn · demo versiya</span>
+        <span class="footer__sep">·</span>
+        <a href="https://speaklab.me" target="_blank" rel="noopener" data-i18n="footer_credit">SpeakLab tərəfindən hazırlanıb</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ANIMATED PLATE CLOSE-UP ZOOM SPOTLIGHT MODAL -->
+  <div class="spotlight" id="dishSpotlight" role="dialog" aria-modal="true" aria-labelledby="spotTitle" hidden>
+    <div class="spotlight__backdrop" data-close-spotlight></div>
+    <div class="spotlight__shell">
+      <button type="button" class="spotlight__close" id="spotCloseBtn" aria-label="Bağla">✕</button>
+
+      <!-- Left: Interactive Animated Close-Up Plate Stage -->
+      <div class="spotlight__stage" id="spotStage">
+        <div class="spotlight__mandala" aria-hidden="true"></div>
+        <div class="spotlight__cat-tag" id="spotCat"></div>
+
+        <div class="spotlight__plate-wrap" id="spotPlateWrap">
+          <img id="spotImg" src="" alt="" class="spotlight__img">
+        </div>
+
+        <div class="spotlight__stage-controls">
+          <button type="button" class="zoom-toggle" id="spotZoomBtn" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/>
+            </svg>
+            <span id="spotZoomLabel">Yaxınlaşdır (1.75×)</span>
+          </button>
+
+          <div class="spot-nav-arrows">
+            <button type="button" class="spot-arrow" id="spotPrevBtn" aria-label="Əvvəlki yemək">←</button>
+            <span class="spot-counter" id="spotCounter">1 / 53</span>
+            <button type="button" class="spot-arrow" id="spotNextBtn" aria-label="Növbəti yemək">→</button>
+          </div>
+        </div>
+        <p class="spotlight__pan-hint" id="spotPanHint" data-i18n="spot_pan_hint">Yaxın planda görmək üçün boşqabın üzərinə vurun</p>
+      </div>
+
+      <!-- Right: Dish Info, Ingredients, Size Variants & Order -->
+      <div class="spotlight__info">
+        <div class="spotlight__eyebrow" data-i18n="spot_eyebrow">YAXIN PLAN · REAL MENYU</div>
+        <h3 class="spotlight__title" id="spotTitle"></h3>
+        <div class="spotlight__price-row">
+          <span class="spotlight__price" id="spotPrice"></span>
+          <span class="spotlight__size-note" id="spotSizeNote"></span>
+        </div>
+
+        <div class="spotlight__variants" id="spotVariants" hidden></div>
+
+        <div class="spotlight__ing-wrap" id="spotIngWrap">
+          <div class="spotlight__label" data-i18n="spot_ingredients">Tərkibi</div>
+          <div class="spotlight__ingredients" id="spotIngredients"></div>
+        </div>
+
+        <div class="spotlight__actions">
+          <div class="stepper stepper--dark">
+            <button type="button" class="stepper__btn" id="spotQtyMinus" aria-label="Miqdarı azalt">−</button>
+            <span class="stepper__val" id="spotQtyVal">1</span>
+            <button type="button" class="stepper__btn" id="spotQtyPlus" aria-label="Miqdarı artır">+</button>
+          </div>
+
+          <button type="button" class="btn btn--gold btn--lg spotlight__add" id="spotAddBtn">
+            <span data-i18n="spot_add">Sifarişə əlavə et</span>
+          </button>
+        </div>
+
+        <a href="#" target="_blank" rel="noopener" class="spotlight__wa-direct" id="spotWaDirect">
+          <span data-i18n="spot_wa_direct">Bu yeməyi birbaşa WhatsApp-da soruş →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING ORDER TRAY DRAWER -->
+  <div class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer__backdrop" data-close-drawer></div>
+    <aside class="drawer__panel">
+      <div class="drawer__head">
+        <div>
+          <h3 id="drawerTitle" data-i18n="drawer_title">Sifariş Siyahınız</h3>
+          <p class="drawer__sub" data-i18n="drawer_sub">WhatsApp mesajına hazır şəkildə köçürülür</p>
+        </div>
+        <button type="button" class="drawer__close" id="drawerCloseBtn" aria-label="Bağla">✕</button>
+      </div>
+
+      <div class="drawer__body" id="drawerBody"></div>
+
+      <div class="drawer__foot" id="drawerFoot">
+        <div class="drawer__total">
+          <span data-i18n="drawer_total">Təxmini cəm</span>
+          <strong id="drawerTotalVal">0.00 ₼</strong>
+        </div>
+        <div class="drawer__btns">
+          <a href="#" target="_blank" rel="noopener" class="btn btn--gold btn--full" id="drawerWaBtn" data-i18n="drawer_wa">
+            WhatsApp-a Sifariş Göndər
+          </a>
+          <button type="button" class="btn btn--outline btn--full" id="drawerToReserveBtn" data-i18n="drawer_reserve">
+            Masa Rezervasiyasına Əlavə Et
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- MOBILE STICKY BOTTOM BAR (Appears after hero) -->
+  <div class="mbar" id="mobileBar" aria-label="Sürətli əməliyyatlar">
+    <a href="tel:+994103191211" class="mbar__item">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      <span data-i18n="mbar_call">Zəng</span>
+    </a>
+    <a href="#menu" class="mbar__item mbar__item--primary">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span data-i18n="mbar_menu">Menyu</span>
+    </a>
+    <button type="button" class="mbar__item" id="mbarCartBtn">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16l-1.5 11.5a2 2 0 0 1-2 1.5H7.5a2 2 0 0 1-2-1.5L4 6Z"/><path d="M9 6V5a3 3 0 0 1 6 0v1"/></svg>
+      <span id="mbarCartLabel">Sifariş (0)</span>
+    </button>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- GSAP 3.12.5 + ScrollTrigger & Lenis 1.1.13 -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="menu-data.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
